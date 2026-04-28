@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+@plugin "daisyui";
+
+:root{
+  --text-primary:#1E1B4B;
+  --text-secondary :#F94361;
+  --text-muted: #94A3B8;
+  --active-link :#4338CA;
+  --btn-primary-bg:#070235;
+  --btn-secondary-bg:#DEE2EF;
+  --btn-primary-text:#fff;
+  --btn-secondary-text:#60646F;
+
+  --success-text:#15803D;
+  --success-bg:#F0FDF4;
+  --bg-primary:#eef2ff;
+  --bg-secondary:#fff;
+}
+
+
+/* *{
+  margin:0;
+  padding:0;
+  
+} */
+body{
+  overflow-x: hidden;
+  font-family: 'changa';
+}
+main{
+  width: 100vw;
+  height: 100vh;
+}
+
+.result{
+  width: 100%;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
