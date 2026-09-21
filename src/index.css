@@ -1,0 +1,5 @@
+/* Base resets that complement Tailwind browser build */
+html, body, #root { min-height: 100%; }
+body { margin: 0; }
+img, svg { display: inline-block; vertical-align: middle; }
+dialog::backdrop { background: rgba(15, 10, 40, 0.5); backdrop-filter: blur(3px); }
